@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+.DS_Store
+attendance_records/*.csv
+encodings.pkl
+
+# Student photos (not tracked in git)
+raw_photos/*
